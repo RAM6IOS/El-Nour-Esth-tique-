@@ -1,0 +1,8 @@
+{
+  "name": "El Nour Esthétique",
+  "description": "Clinique d'esthétique médicale et de nutrition à Larbaâ, Blida — site public multilingue (FR/AR/EN) et portail d'administration clinique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

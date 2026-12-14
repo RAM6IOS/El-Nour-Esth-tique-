@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion des Séances — Administration El Nour Esthétique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="40f62f9ef582498f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#B49254',
+        'champagne-soft': '#E7C17E',
+        'mint-brand': '#7CC3B5',
+        'mint-soft': '#D1F9EC',
+        'deep-sage': '#254940',
+        'success': '#1F6F54',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E5',
+        'on-success-container': '#0E4230',
+        'warning': '#8F6114',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDEBD0',
+        'on-warning-container': '#5C3C08',
+        'light-primary': '#22665A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3E8072',
+        'light-on-primary-container': '#F4FFFA',
+        'light-secondary': '#41655B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3EBDE',
+        'light-on-secondary-container': '#11362E',
+        'light-tertiary': '#74571F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF9EF',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DE',
+        'light-surface-container-highest': '#E7E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DBE5E0',
+        'light-on-surface-variant': '#3F4946',
+        'light-outline': '#6F7976',
+        'light-outline-variant': '#BFC9C5',
+        'light-inverse-surface': '#32302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#91D3C3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex">
+
+  <!-- Sidebar -->
+  <aside class="hidden lg:flex w-64 shrink-0 flex-col bg-light-surface-container-lowest border-r border-light-outline-variant/60 min-h-screen justify-between">
+    <div class="p-5 flex flex-col gap-6">
+      <a href="../admin-dashboard/TableauDeBord.html" class="flex items-center gap-3 pb-4 border-b border-light-outline-variant/50">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRe02CJup_13xSrsDZSazQ0z8KrmCkTRC2j7XMcfhvnu6AGobbvKIo4BDp6RhBpHLEp3woxFt8ourHdF18dlqMIxIY-u_IaoEXWtQY_yoeXZHS0vAhZvy_5HYRwixLuNmZeiSAN4Uu-Hi78N63KgIDBr2i0zMs4rQ_Ii6ZhL-QbpIeeHqYR2FEImiKlGoQefInUntJtzZFJaN3RBu6CiFlZEK9RL1gvLRRQEgLCgvhi1PEsjrWmiGkuZI" alt="Logo El Nour Esthétique" class="w-10 h-10 rounded-lg object-cover border border-light-outline-variant/50" data-stitch-original-src="ae94b55c179624a4===../../uploads/536280813_1429617158783299_1208001151982-84fa89.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-deep-sage leading-tight">EL NOUR</span>
+          <span class="font-label text-label-sm text-light-tertiary">Gestion Clinique</span>
+        </div>
+      </a>
+      <nav aria-label="Menu administration" class="flex flex-col gap-1">
+        <a href="../admin-dashboard/TableauDeBord.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Tableau de bord</span></a>
+        <a href="../admin-clients/Clients.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">group</span><span>Clients</span></a>
+        <a href="../admin-appointments/RendezVous.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>Rendez-vous</span></a>
+        <a href="../public-services/NosServices.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">spa</span><span>Services</span></a>
+        <a href="../admin-sessions/Seances.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">clinical_notes</span><span>Séances</span></a>
+        <a href="../admin-nutrition/SuiviNutritionnel.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">nutrition</span><span>Suivi nutritionnel</span></a>
+        <a href="../admin-payments/Paiements.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">payments</span><span>Paiements</span></a>
+        <a href="../admin-reports/Rapports.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">analytics</span><span>Rapports</span></a>
+      </nav>
+    </div>
+    <div class="p-5 border-t border-light-outline-variant/50">
+      <a href="../public-home/Accueil.html" class="flex items-center gap-2 px-3 py-2 rounded-lg text-light-primary hover:bg-light-surface-container font-label text-label-sm">
+        <span class="material-symbols-outlined text-[16px]">open_in_new</span><span>Voir le site public</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant/60 h-16 px-6 flex items-center justify-between gap-4">
+      <h1 class="font-headline text-headline-md text-deep-sage">Gestion des Séances &amp; Programmes</h1>
+      <span class="font-label text-label-sm text-light-on-surface-variant">Données de démonstration</span>
+    </header>
+
+    <main class="p-6 md:p-8 flex flex-col gap-6 max-w-7xl w-full mx-auto">
+      <!-- Active Programs Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Demonstration Client A -->
+        <article class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-4">
+          <div class="flex items-start justify-between">
+            <div>
+              <span class="font-label text-label-sm text-light-tertiary uppercase">Programme actif</span>
+              <h2 class="font-headline text-headline-md text-deep-sage">Salima Mansouri (Client A)</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Forfait exemple — Soins cutanés (6 séances)</p>
+            </div>
+            <span id="prog-a-badge" class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">En cours</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 bg-light-surface-container-low p-4 rounded-lg text-center">
+            <div><span class="text-label-sm text-light-on-surface-variant block">Total</span><strong class="font-title text-title-lg text-deep-sage tabular-nums">6</strong></div>
+            <div><span class="text-label-sm text-light-on-surface-variant block">Effectuées</span><strong id="prog-a-done" class="font-title text-title-lg text-light-primary tabular-nums">3</strong></div>
+            <div><span class="text-label-sm text-light-on-surface-variant block">Restantes</span><strong id="prog-a-rem" class="font-title text-title-lg text-light-tertiary tabular-nums">3</strong></div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+              <span>Progression</span>
+              <span id="prog-a-pct" class="tabular-nums">50%</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="prog-a-bar" class="h-full bg-light-primary rounded-full w-[50%] transition-all duration-state-change"></div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <span class="font-body text-body-md text-light-on-surface-variant">Prochaine séance : <strong class="text-deep-sage tabular-nums">21/12/2026</strong></span>
+            <button type="button" onclick="incrementSession()" class="px-4 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-sm">Valider séance suivante</button>
+          </div>
+        </article>
+
+        <!-- Client B -->
+        <article class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 p-6 shadow-sm flex flex-col gap-4">
+          <div class="flex items-start justify-between">
+            <div>
+              <span class="font-label text-label-sm text-light-tertiary uppercase">Programme actif</span>
+              <h2 class="font-headline text-headline-md text-deep-sage">Yasmine Khelifi</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Protocole éclat visage (4 séances)</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Terminé</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 bg-light-surface-container-low p-4 rounded-lg text-center">
+            <div><span class="text-label-sm text-light-on-surface-variant block">Total</span><strong class="font-title text-title-lg text-deep-sage tabular-nums">4</strong></div>
+            <div><span class="text-label-sm text-light-on-surface-variant block">Effectuées</span><strong class="font-title text-title-lg text-light-primary tabular-nums">4</strong></div>
+            <div><span class="text-label-sm text-light-on-surface-variant block">Restantes</span><strong class="font-title text-title-lg text-light-on-surface-variant tabular-nums">0</strong></div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex justify-between text-label-sm text-light-on-surface-variant">
+              <span>Progression</span>
+              <span class="tabular-nums">100%</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full bg-success rounded-full w-full"></div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <span class="font-body text-body-md text-light-on-surface-variant">Dernière séance : <strong class="text-deep-sage tabular-nums">10/12/2026</strong></span>
+            <a href="../admin-clients/Clients.html" class="font-label text-label-sm text-light-primary hover:underline">Voir le dossier</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Session History Table -->
+      <section class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 overflow-x-auto shadow-sm">
+        <div class="p-5 border-b border-light-outline-variant/50">
+          <h2 class="font-headline text-headline-md text-deep-sage">Historique &amp; Séances à venir</h2>
+        </div>
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant/60">
+            <tr>
+              <th class="px-5 py-3 font-label text-label-sm uppercase text-deep-sage">Client</th>
+              <th class="px-5 py-3 font-label text-label-sm uppercase text-deep-sage">Programme</th>
+              <th class="px-5 py-3 font-label text-label-sm uppercase text-deep-sage">Séance</th>
+              <th class="px-5 py-3 font-label text-label-sm uppercase text-deep-sage">Date</th>
+              <th class="px-5 py-3 font-label text-label-sm uppercase text-deep-sage">Statut</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant/40">
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-deep-sage">Salima Mansouri</td>
+              <td class="px-5 py-3.5 text-body-md">Forfait exemple (6 séances)</td>
+              <td class="px-5 py-3.5 tabular-nums">Séance 4 / 6</td>
+              <td class="px-5 py-3.5 tabular-nums">21/12/2026</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Programmée</span></td>
+            </tr>
+            <tr>
+              <td class="px-5 py-3.5 font-bold text-deep-sage">Salima Mansouri</td>
+              <td class="px-5 py-3.5 text-body-md">Forfait exemple (6 séances)</td>
+              <td class="px-5 py-3.5 tabular-nums">Séance 3 / 6</td>
+              <td class="px-5 py-3.5 tabular-nums">07/12/2026</td>
+              <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Terminée</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let done = 3;
+    function incrementSession() {
+      if (done < 6) done++;
+      const rem = 6 - done;
+      const pct = Math.round((done / 6) * 100);
+      document.getElementById('prog-a-done').textContent = done;
+      document.getElementById('prog-a-rem').textContent = rem;
+      document.getElementById('prog-a-pct').textContent = pct + '%';
+      document.getElementById('prog-a-bar').style.width = pct + '%';
+      if (done === 6) {
+        const b = document.getElementById('prog-a-badge');
+        b.textContent = 'Terminé';
+        b.className = 'px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      }
+    }
+  </script>
+
+
+</body></html>

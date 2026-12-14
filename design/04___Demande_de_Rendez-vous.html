@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demande de Rendez-vous — El Nour Esthétique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="40f62f9ef582498f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#B49254',
+        'champagne-soft': '#E7C17E',
+        'mint-brand': '#7CC3B5',
+        'mint-soft': '#D1F9EC',
+        'deep-sage': '#254940',
+        'success': '#1F6F54',
+        'on-success': '#FFFFFF',
+        'success-container': '#D6F2E5',
+        'on-success-container': '#0E4230',
+        'warning': '#8F6114',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDEBD0',
+        'on-warning-container': '#5C3C08',
+        'light-primary': '#22665A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3E8072',
+        'light-on-primary-container': '#F4FFFA',
+        'light-secondary': '#41655B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C3EBDE',
+        'light-on-secondary-container': '#11362E',
+        'light-tertiary': '#74571F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF9EF',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DE',
+        'light-surface-container-highest': '#E7E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DBE5E0',
+        'light-on-surface-variant': '#3F4946',
+        'light-outline': '#6F7976',
+        'light-outline-variant': '#BFC9C5',
+        'light-inverse-surface': '#32302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-inverse-primary': '#91D3C3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=Lato:wght@300;400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <a href="../public-home/Accueil.html" class="flex items-center gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRe02CJup_13xSrsDZSazQ0z8KrmCkTRC2j7XMcfhvnu6AGobbvKIo4BDp6RhBpHLEp3woxFt8ourHdF18dlqMIxIY-u_IaoEXWtQY_yoeXZHS0vAhZvy_5HYRwixLuNmZeiSAN4Uu-Hi78N63KgIDBr2i0zMs4rQ_Ii6ZhL-QbpIeeHqYR2FEImiKlGoQefInUntJtzZFJaN3RBu6CiFlZEK9RL1gvLRRQEgLCgvhi1PEsjrWmiGkuZI" alt="Logo El Nour Esthétique" class="w-12 h-12 rounded-lg object-cover border border-light-outline-variant/50" data-stitch-original-src="ae94b55c179624a4===../../uploads/536280813_1429617158783299_1208001151982-84fa89.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-deep-sage tracking-wide">EL NOUR ESTHÉTIQUE</span>
+          <span class="font-label text-label-sm text-light-tertiary">Esthétique médicale et nutrition</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-6">
+        <a href="../public-home/Accueil.html" class="font-label text-label-lg text-deep-sage hover:text-light-primary">Accueil</a>
+        <a href="../public-services/NosServices.html" class="font-label text-label-lg text-deep-sage hover:text-light-primary">Nos Services</a>
+        <a href="../public-about/APropos.html" class="font-label text-label-lg text-deep-sage hover:text-light-primary">À Propos</a>
+        <a href="../public-contact/Contact.html" class="font-label text-label-lg text-deep-sage hover:text-light-primary">Contact</a>
+      </nav>
+
+      <a href="../public-services/NosServices.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-deep-sage hover:text-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Retour</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 py-12">
+    <div class="max-w-3xl mx-auto px-6 flex flex-col gap-8">
+      <div class="text-center flex flex-col gap-2">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-tertiary">Prise de rendez-vous en ligne</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-sage">Demande de rendez-vous</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">
+          Une demande de rendez-vous n&#39;est pas automatiquement confirmée. Notre secrétariat vous contactera pour valider votre créneau.
+        </p>
+      </div>
+
+      <!-- Step Indicator -->
+      <nav aria-label="Étapes de la demande" class="grid grid-cols-5 gap-2">
+        <div id="ind-1" class="flex flex-col items-center gap-1.5">
+          <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm tabular-nums">1</div>
+          <span class="font-label text-label-sm text-deep-sage hidden sm:inline">Catégorie</span>
+        </div>
+        <div id="ind-2" class="flex flex-col items-center gap-1.5">
+          <div class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm tabular-nums">2</div>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">Service</span>
+        </div>
+        <div id="ind-3" class="flex flex-col items-center gap-1.5">
+          <div class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm tabular-nums">3</div>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">Créneau</span>
+        </div>
+        <div id="ind-4" class="flex flex-col items-center gap-1.5">
+          <div class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm tabular-nums">4</div>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">Coordonnées</span>
+        </div>
+        <div id="ind-5" class="flex flex-col items-center gap-1.5">
+          <div class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm tabular-nums">5</div>
+          <span class="font-label text-label-sm text-light-on-surface-variant hidden sm:inline">Vérification</span>
+        </div>
+      </nav>
+
+      <!-- Wizard Container -->
+      <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant/60 p-8 shadow-sm">
+        <!-- STEP 1 -->
+        <section id="step-1" class="flex flex-col gap-6">
+          <h2 class="font-headline text-headline-md text-deep-sage">Étape 1 : Choisissez une catégorie de service</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <button type="button" onclick="selectCategory(&#39;Esthétique médicale&#39;)" id="cat-est" class="text-left p-6 rounded-xl border-2 border-light-primary bg-light-secondary-container/30 flex flex-col gap-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">spa</span>
+              <span class="font-title text-title-lg text-deep-sage">Esthétique médicale</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">Consultations d&#39;évaluation et soins médicaux de la peau.</span>
+            </button>
+            <button type="button" onclick="selectCategory(&#39;Nutrition&#39;)" id="cat-nut" class="text-left p-6 rounded-xl border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">nutrition</span>
+              <span class="font-title text-title-lg text-deep-sage">Nutrition</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">Bilans nutritionnels, consultations et suivi personnalisé.</span>
+            </button>
+          </div>
+          <div class="flex justify-end pt-2">
+            <button type="button" onclick="goStep(2)" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">Continuer vers le service</button>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section id="step-2" hidden class="flex flex-col gap-6">
+          <h2 class="font-headline text-headline-md text-deep-sage">Étape 2 : Choisissez un service spécifique</h2>
+          <div class="flex flex-col gap-3" id="service-options">
+            <label class="flex items-center gap-3 p-4 rounded-lg border border-light-primary bg-light-secondary-container/20 cursor-pointer">
+              <input type="radio" name="service" value="Consultation d&#39;évaluation esthétique" checked class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-deep-sage font-bold">Consultation d&#39;évaluation esthétique</span>
+            </label>
+            <label class="flex items-center gap-3 p-4 rounded-lg border border-light-outline-variant cursor-pointer hover:border-light-primary">
+              <input type="radio" name="service" value="Soin du visage &amp; éclat cutané (Modèle)" class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-deep-sage">Soin du visage &amp; éclat cutané (Modèle)</span>
+            </label>
+            <label class="flex items-center gap-3 p-4 rounded-lg border border-light-outline-variant cursor-pointer hover:border-light-primary">
+              <input type="radio" name="service" value="Consultation de nutrition / Bilan nutritionnel" class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-deep-sage">Consultation de nutrition / Bilan nutritionnel</span>
+            </label>
+          </div>
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="goStep(1)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-deep-sage font-label text-label-lg">Précédent</button>
+            <button type="button" onclick="goStep(3)" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Choisir la date et l&#39;heure</button>
+          </div>
+        </section>
+
+        <!-- STEP 3 -->
+        <section id="step-3" hidden class="flex flex-col gap-6">
+          <h2 class="font-headline text-headline-md text-deep-sage">Étape 3 : Date et horaire souhaités</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-deep-sage">Date souhaitée</span>
+              <input id="rdv-date" type="date" value="2026-12-16" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-deep-sage">Créneau préféré</span>
+              <select id="rdv-time" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+                <option value="09:30">09:30 — Matin</option>
+                <option value="11:00">11:00 — Matin</option>
+                <option value="14:00">14:00 — Après-midi</option>
+                <option value="15:30">15:30 — Après-midi</option>
+              </select>
+            </label>
+          </div>
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="goStep(2)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-deep-sage font-label text-label-lg">Précédent</button>
+            <button type="button" onclick="goStep(4)" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Saisir vos coordonnées</button>
+          </div>
+        </section>
+
+        <!-- STEP 4 -->
+        <section id="step-4" hidden class="flex flex-col gap-6">
+          <h2 class="font-headline text-headline-md text-deep-sage">Étape 4 : Vos coordonnées</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-deep-sage">Nom complet</span>
+              <input id="rdv-name" type="text" placeholder="Ex. Amira Benali" value="Amira Benali" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-deep-sage">Numéro de téléphone</span>
+              <input id="rdv-phone" type="tel" placeholder="05XX XX XX XX" value="0550 12 34 56" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-deep-sage">Méthode de contact préférée</span>
+            <select id="rdv-contact" class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+              <option value="Appel téléphonique">Appel téléphonique</option>
+              <option value="WhatsApp">WhatsApp</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-deep-sage">Message optionnel</span>
+            <textarea id="rdv-msg" rows="3" placeholder="Précisez votre disponibilité ou toute question..." class="px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md"></textarea>
+          </label>
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="goStep(3)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-deep-sage font-label text-label-lg">Précédent</button>
+            <button type="button" onclick="prepareReview()" class="px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Vérifier la demande</button>
+          </div>
+        </section>
+
+        <!-- STEP 5 -->
+        <section id="step-5" hidden class="flex flex-col gap-6">
+          <h2 class="font-headline text-headline-md text-deep-sage">Étape 5 : Récapitulatif de votre demande</h2>
+          <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-body-md">
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">Catégorie</span><strong id="rev-cat" class="text-deep-sage">Esthétique médicale</strong></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">Service</span><strong id="rev-srv" class="text-deep-sage">Consultation d&#39;évaluation esthétique</strong></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">Date &amp; Heure</span><strong id="rev-dt" class="text-deep-sage tabular-nums">16/12/2026 · 09:30</strong></div>
+            <div><span class="font-label text-label-sm text-light-on-surface-variant block">Patient</span><strong id="rev-who" class="text-deep-sage">Amira Benali · 0550 12 34 56</strong></div>
+          </div>
+          <div class="p-4 rounded-lg bg-warning-container text-on-warning-container flex items-start gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">info</span>
+            <span class="font-body text-body-md">Attention : cet envoi constitue une <strong>demande de rendez-vous</strong> et non une confirmation définitive. Le secrétariat vous contactera pour confirmer l&#39;horaire.</span>
+          </div>
+          <div class="flex justify-between pt-2">
+            <button type="button" onclick="goStep(4)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-deep-sage font-label text-label-lg">Modifier</button>
+            <button type="button" onclick="submitRequest()" class="px-7 py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">Envoyer la demande</button>
+          </div>
+        </section>
+
+        <!-- CONFIRMATION -->
+        <section id="step-done" hidden class="flex flex-col items-center text-center gap-4 py-6">
+          <div class="w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[30px]" aria-hidden="true">check_circle</span>
+          </div>
+          <h2 class="font-headline text-headline-md text-deep-sage">Demande enregistrée avec succès</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Votre demande de rendez-vous a bien été transmise à El Nour Esthétique (statut : <strong>Nouvelle demande</strong>). Notre équipe vous contactera prochainement pour confirmer le créneau définitif.
+          </p>
+          <a href="../public-home/Accueil.html" class="mt-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Retour à l&#39;accueil</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant/60 py-8">
+    <div class="max-w-6xl mx-auto px-6 text-center text-label-sm text-light-on-surface-variant">
+      © 2026 El Nour Esthétique — Larbaâ, Blida, Algérie
+    </div>
+  </footer>
+
+  <script>
+    let chosenCat = 'Esthétique médicale';
+    function selectCategory(cat) {
+      chosenCat = cat;
+      const est = document.getElementById('cat-est');
+      const nut = document.getElementById('cat-nut');
+      if (cat === 'Nutrition') {
+        nut.className = 'text-left p-6 rounded-xl border-2 border-light-primary bg-light-secondary-container/30 flex flex-col gap-2';
+        est.className = 'text-left p-6 rounded-xl border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-2';
+      } else {
+        est.className = 'text-left p-6 rounded-xl border-2 border-light-primary bg-light-secondary-container/30 flex flex-col gap-2';
+        nut.className = 'text-left p-6 rounded-xl border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary flex flex-col gap-2';
+      }
+    }
+    function goStep(n) {
+      [1,2,3,4,5].forEach(i => {
+        document.getElementById('step-' + i).hidden = (i !== n);
+        const circle = document.querySelector('#ind-' + i + ' div');
+        circle.className = i <= n
+          ? 'w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm tabular-nums'
+          : 'w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm tabular-nums';
+      });
+      document.getElementById('step-done').hidden = true;
+    }
+    function prepareReview() {
+      const srv = document.querySelector('input[name="service"]:checked')?.value || 'Consultation';
+      document.getElementById('rev-cat').textContent = chosenCat;
+      document.getElementById('rev-srv').textContent = srv;
+      document.getElementById('rev-dt').textContent = document.getElementById('rdv-date').value + ' · ' + document.getElementById('rdv-time').value;
+      document.getElementById('rev-who').textContent = document.getElementById('rdv-name').value + ' · ' + document.getElementById('rdv-phone').value;
+      goStep(5);
+    }
+    function submitRequest() {
+      [1,2,3,4,5].forEach(i => document.getElementById('step-' + i).hidden = true);
+      document.getElementById('step-done').hidden = false;
+    }
+  </script>
+
+
+</body></html>
